@@ -1,39 +1,103 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>hoja de caleb</title>
-    <link rel="stylesheet" href="ccs/stilos.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Café</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>HOJA DE VIDA</h1>
-    <img src="img/CALEB.enc " width="100" height="100"/>
-    <P>________________________________________________________________________________________________________</P>
-    <h2>DATOS PERSONALES</H2>
-    <p>_________________________________________________________________________________________________________</p>
-    <p>PRIMER NOMBRE: Caleb</p>
-    <p>SEGUNDO NOMBRE: David</p>
-    <p>PRIMER APELLIDO: Perez</p>
-    <p>SEGUNDO APELLIDO: Cardenas</p> 
-    <p>ESTADO CIVIL: Soltero</p>
-    <p>EDAD: 18 Años</p>
-    <p>CORREO: calebdavidperezacardenas@gmail.com</p>
-    <p>CELULAR: 3150724491</p>
-    <p>__________________________________________________________________________________________________________</p>
-    <h2>ESTUDIOS</h2>
-    <P>__________________________________________________________________________________________________________</P>
-    <p>EDUCACION PRIMARIA:Colegio Adventista</p>
-    <p>EDUCACION BACHILLER: Colegio Adventista</p>
-    <p>EDUCACION SUPERIOR: Tecnologo en Analisis y Desarrolo de Sofware</p>
-    <p>_____________________________________________________________________________________________________________</p>
-    <h2>EXPERIENCIA LABORAL</h2>
-    <P>______________________________________________________________________________________________________________</P>
-    <P>SERVICIO SOCIAL: Culinaria 1 año</P>
-    <p>DESEÑADOR GRAFICO: Diseñae videos logos imagenes para publicitar evemtos</p>
-    <p>EXPERIENCIA TOTAL: 3 años</p>
-    <p>_______________________________________________________________________________________________________________</p>
-    <h2>FIRMA DE CONTRATISTA</h2>
-    <P>FIRMA:_____________________________</P>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h2>Aurora Café</h2>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Productos</a>
+      <a href="#">Nosotros</a>
+      <a href="#">Blog</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>El mejor café de Colombia</h1>
+      <p>Granos seleccionados del Eje Cafetero, tostados artesanalmente cada mañana para ti.</p>
+      <button>Ver menú</button>
+    </div>
+    <div class="hero-img">
+      <p>[ Imagen Hero ]</p>
+    </div>
+  </section>
+
+  
+  <section class="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="grid-productos">
+
+      <div class="card">
+        <div class="img">[ Imagen ]</div>
+        <h3>Espresso</h3>
+        <p>Café concentrado de intenso sabor.</p>
+        <span>$4.500</span>
+      </div>
+
+      <div class="card">
+        <div class="img">[ Imagen ]</div>
+        <h3>Cappuccino</h3>
+        <p>Espresso con leche vaporizada y espuma.</p>
+        <span>$7.800</span>
+      </div>
+
+      <div class="card">
+        <div class="img">[ Imagen ]</div>
+        <h3>Latte Vainilla</h3>
+        <p>Suave mezcla con jarabe de vainilla.</p>
+        <span>$8.500</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contacto">
+    <div class="info">
+      <h2>Contáctanos</h2>
+      <p>Cra. 5 #23-45, Ibagué</p>
+      <p>+57 300 123 4567</p>
+      <p>hola@aurora.co</p>
+      <p>Lun - Sáb: 7am - 9pm</p>
+    </div>
+
+    <form class="formulario">
+      <input type="text" placeholder="Tu nombre">
+      <input type="email" placeholder="correo@ejemplo.com">
+      <textarea placeholder="Escribe aquí..."></textarea>
+      <button>Enviar</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <h3>Aurora Café</h3>
+      <p>Café colombiano de altura desde 2015.</p>
+    </div>
+
+    <div>
+      <h3>Enlaces</h3>
+      <p>Inicio</p>
+      <p>Productos</p>
+      <p>Blog</p>
+    </div>
+
+    <div>
+      <h3>Redes</h3>
+      <p>Facebook</p>
+      <p>Instagram</p>
+      <p>TikTok</p>
+    </div>
+  </footer>
+
 </body>
 </html>
